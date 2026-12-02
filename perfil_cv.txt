@@ -2,11 +2,11 @@
 
 ## DATOS BÁSICOS
 - Nombre: Adrián Barrena Castillón
-- Titular profesional: Estudiante de ADE + Data Science en ESIC University y fundador de Heredia (SaaS legaltech). Perfil orientado a Data / BI / Business Analyst y a Datos e IA.
+- Titular profesional: Profesional de datos, negocio e IA, formado en ADE + Data Science en ESIC University y fundador de Heredia (SaaS legaltech). Perfil orientado a Data / BI / Business Analyst y a Datos e IA.
 - Ciudad: Madrid, España
 - Email de contacto: barrenacastillonadrian@gmail.com
 - LinkedIn: https://www.linkedin.com/in/adrian-barrena-castillon
-- GitHub: no tiene perfil público de GitHub todavía; prevé publicar proyectos más adelante.
+- GitHub: https://github.com/adrianbarrena (perfil activo; todavía no ha publicado allí sus proyectos destacados).
 - Perfil personal: creativo, orientado a objetivos, amigable y comprometido; le encanta viajar y aprender de otras culturas.
 
 ## FORMACIÓN ACADÉMICA
@@ -51,7 +51,7 @@
 - Otros: carnet de conducir (permiso B).
 
 ## DISPONIBILIDAD Y PREFERENCIAS
-- Busca activamente su primer empleo como Data Analyst / BI / Business Analyst júnior o en Datos e IA; como alternativa, puestos de perfil ADE-negocio. También le interesan proyectos de iniciación en el entorno bancario.
+- Está interesado en incorporarse como Data Analyst / BI / Business Analyst júnior o en Datos e IA; como alternativa, puestos de perfil ADE-negocio. También le interesan proyectos de iniciación en el entorno bancario.
 - Preferencia: 100 % remoto desde España; en segundo lugar, híbrido en Madrid. Contrato indefinido, con recorrido a largo plazo hacia Data Science / IA.
 - Fecha concreta de incorporación: no se indica públicamente; para concretarla hay que contactar directamente con Adrián por email.
 

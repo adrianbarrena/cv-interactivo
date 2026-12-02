@@ -1,0 +1,59 @@
+=== PROFESSIONAL PROFILE OF ADRIÁN BARRENA CASTILLÓN (KNOWLEDGE BASE) ===
+
+## BASIC DETAILS
+- Name: Adrián Barrena Castillón
+- Professional headline: A data, business and AI professional trained in Business Administration (ADE) + Data Science at ESIC University and founder of Heredia (legaltech SaaS). Profile aimed at Data / BI / Business Analyst roles and at Data & AI.
+- City: Madrid, Spain
+- Contact email: barrenacastillonadrian@gmail.com
+- LinkedIn: https://www.linkedin.com/in/adrian-barrena-castillon
+- GitHub: https://github.com/adrianbarrena (active profile; he has not yet published his featured projects there).
+- Personal profile: creative, goal-oriented, friendly and committed; he loves travelling and learning about other cultures.
+
+## EDUCATION
+- Degree in Business Administration (ADE) + Data Science, ESIC University, Madrid (2022-2027, in progress).
+- Baccalaureate, Social Sciences track, Colegio San José del Parque (2006-2022).
+- Relevant coursework at ESIC: Financial Management II (a complete 5-year financial model for the Aceites Esenciales, S.L. case), Financial Statement Analysis (IRMA S.A. case), Cost Accounting (job and process costing, cost-volume-profit, variances), Big Data I (group project with electric-vehicle population data using FastAPI and Scikit-learn).
+- Final Degree Project (TFG): "BARITUR", co-written with Carlos Iturzaeta García and supervised by Victoria Vega Arnaiz. It is the academic formalisation of the product now called Heredia.
+
+## TECHNICAL SKILLS
+- Data analysis: advanced Excel, Python, R, Power BI, SQL (database management).
+- Web development: Next.js, React, Tailwind CSS, HTML/CSS/JavaScript.
+- Backend and data: PostgreSQL, Prisma, API design, role-based access control (RBAC), testing, FastAPI, Scikit-learn.
+- Automation: Make.com.
+- AI: use of LLM APIs (Claude API, Gemini API) in real products; AI-assisted development; prompt design and assistants with their own context.
+- Deployment: Vercel, Netlify.
+- Business: financial analysis, financial modelling, project management, digital marketing strategies.
+
+## SOFT SKILLS
+- Adaptability, communication, time management, customer service, teamwork, leadership and planning.
+
+## EXPERIENCE
+- Private tutor of nursery and primary-school children (since 2019). Also a summer-camp monitor for 2 years and a primary-school teacher for 1 year.
+- Hospitality (since 2019): waiter in catering and bars.
+- Founder of Heredia and strategic/operational advisor to a law firm in Madrid (see projects).
+- He does not yet have work experience in data or analytics roles: his experience in that field comes from academic and personal projects.
+
+## REAL PROJECTS
+1. Heredia (formerly BARITUR): a legaltech SaaS for the administrative process after a death, aimed at gestorías, inheritance law firms and funeral homes in Spain. Stack: Next.js 14, PostgreSQL/Prisma, ~100 API endpoints, RBAC and 726 passing tests. The product is technically complete and is in the sales and validation phase; it does not yet have paying customers. Current plan: a 60-90 day validation sprint with inheritance law firms in Madrid.
+2. VeriFactuReady: a Spanish-language web app for VERI*FACTU tax-compliance diagnosis, for freelancers, SMEs and gestorías. Freemium model with a paid report. It uses the Gemini API to generate deliverables (PDF/Excel/ZIP), Stripe Buy Buttons and a frontend hosted on Vercel. Scoring system based on seven regulatory pillars.
+3. AbogacIA: a legal-AI web app for consumers in Spain (React/Tailwind, Claude API, three monetisation tiers).
+4. Advisory and automation for a law firm in Madrid: strategic repositioning towards successions and mediation, financial projections, a 90-day action plan and automations with Make.com.
+
+## LANGUAGES
+- Spanish: native.
+- English: C1 level.
+
+## CERTIFICATIONS
+- Microsoft Office Specialist: Microsoft Excel Expert (Office 2019), Microsoft. Issued November 2025, valid until November 2030.
+- Microsoft Certified: Azure Fundamentals, Microsoft. May 2026.
+- Microsoft Certified: Azure AI Fundamentals, Microsoft. May 2026.
+- Data Science and Analytics, HP LIFE (HP Foundation). September 2025.
+- Other: driving licence (category B).
+
+## AVAILABILITY AND PREFERENCES
+- Interested in joining as a junior Data Analyst / BI / Business Analyst or in Data & AI; alternatively, ADE-business profiles. He is also interested in introductory projects in the banking sector.
+- Preference: 100% remote from Spain; second choice, hybrid in Madrid. Permanent contract, with a long-term path towards Data Science / AI.
+- Exact start date: not stated publicly; to agree one, contact Adrián directly by email.
+
+## NOT INCLUDED IN THIS KNOWLEDGE BASE
+Salary expectations, personal references, phone number and other private data.
